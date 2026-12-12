@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="31" fill="#1e211f"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#a8874f" stroke-width="1.5"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#f6f3ee">M<tspan font-style="italic" font-weight="400" fill="#a8874f">&amp;</tspan>F</text>
+</svg>

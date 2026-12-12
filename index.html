@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marlow & Fig | Modern American Bistro in Austin, TX</title>
+  <meta name="description" content="Marlow & Fig is a modern American bistro on South Congress in Austin, Texas. Wood-fired plates, Sunday brunch, patio happy hour, online ordering and private dining.">
+  <meta name="theme-color" content="#1e211f">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Marlow &amp; Fig">
+  <meta property="og:title" content="Marlow & Fig | Modern American Bistro in Austin, TX">
+  <meta property="og:description" content="Marlow & Fig is a modern American bistro on South Congress in Austin, Texas. Wood-fired plates, Sunday brunch, patio happy hour, online ordering and private dining.">
+  <meta property="og:image" content="https://marlow-and-fig-demo.pages.dev/assets/images/hero/a-beautifully-plated-spread-of-1200.webp">
+  <meta property="og:locale" content="en_US">
+  <link rel="canonical" href="https://marlow-and-fig-demo.pages.dev/">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/intl.css">
+  <link rel="preload" as="image" href="assets/images/hero/a-beautifully-plated-spread-of-1800.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://marlow-and-fig-demo.pages.dev/#restaurant",
+  "name": "Marlow & Fig",
+  "description": "Fictional modern American bistro in Austin, Texas, created as a portfolio website demo.",
+  "url": "https://marlow-and-fig-demo.pages.dev/",
+  "image": "https://marlow-and-fig-demo.pages.dev/assets/images/hero/a-beautifully-plated-spread-of-1200.webp",
+  "telephone": "+1-512-555-0142",
+  "email": "hello@example.com",
+  "priceRange": "$$",
+  "servesCuisine": [
+    "New American",
+    "Texan",
+    "Italian",
+    "Pan-Asian"
+  ],
+  "acceptsReservations": "https://marlow-and-fig-demo.pages.dev/reservation",
+  "hasMenu": "https://marlow-and-fig-demo.pages.dev/menu",
+  "currenciesAccepted": "USD",
+  "paymentAccepted": "Credit Card, Debit Card, Apple Pay, Google Pay",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "South Congress Avenue",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "postalCode": "78704",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "11:30",
+      "closes": "22:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "11:30",
+      "closes": "23:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "10:00",
+      "closes": "21:00"
+    }
+  ],
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Wheelchair accessible entrance",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Outdoor seating",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Private dining room",
+      "value": true
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Announcement bar -->
+  <div class="announce" role="region" aria-label="Announcements">
+    <div class="container announce-inner">
+      <p><i class="fa-regular fa-clock" aria-hidden="true"></i> Tue–Sun · Sunday brunch 10 AM – 3 PM · Closed Mondays</p>
+      <p class="announce-offer"><i class="fa-solid fa-martini-glass" aria-hidden="true"></i> Patio happy hour Tue–Fri, 3–6 PM* <a href="index.html#offers">See specials</a></p>
+      <a href="tel:+15125550142"><i class="fa-solid fa-phone" aria-hidden="true"></i> (512) 555-0142</a>
+    </div>
+  </div>
+
+  <!-- Header / navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="Marlow &amp; Fig, home">
+        <span class="logo-mark" aria-hidden="true">M<em>&amp;</em>F</span>
+        <span class="logo-text">Marlow &amp; Fig<small>Modern Bistro · Austin, TX</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li class="has-dropdown">
+            <a href="about.html" data-page="about">About</a>
+            <button class="dd-toggle" type="button" aria-expanded="false" aria-label="Show About submenu"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+            <ul class="dropdown">
+              <li><a href="about.html#story"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Our Story</a></li>
+              <li><a href="about.html#chef"><i class="fa-solid fa-user-tie" aria-hidden="true"></i> Meet the Chef</a></li>
+              <li><a href="about.html#sourcing"><i class="fa-solid fa-leaf" aria-hidden="true"></i> Sourcing</a></li>
+              <li><a href="gallery.html"><i class="fa-solid fa-images" aria-hidden="true"></i> Gallery</a></li>
+              <li><a href="accessibility.html"><i class="fa-solid fa-universal-access" aria-hidden="true"></i> Accessibility</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="menu.html" data-page="menu">Menu</a>
+            <button class="dd-toggle" type="button" aria-expanded="false" aria-label="Show Menu submenu"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+            <ul class="dropdown">
+              <li><a href="menu.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Full Menu</a></li>
+              <li><a href="menu.html?popular=1"><i class="fa-solid fa-star" aria-hidden="true"></i> Guest Favorites</a></li>
+              <li><a href="menu.html?diet=vg"><i class="fa-solid fa-seedling" aria-hidden="true"></i> Vegan Dishes</a></li>
+              <li><a href="menu.html?diet=gf"><i class="fa-solid fa-wheat-awn" aria-hidden="true"></i> Gluten-Free Dishes</a></li>
+              <li><a href="menu.html?cat=drinks"><i class="fa-solid fa-martini-glass-citrus" aria-hidden="true"></i> Drinks</a></li>
+              <li><a href="qr-menu.html"><i class="fa-solid fa-qrcode" aria-hidden="true"></i> QR Table Menu</a></li>
+            </ul>
+          </li>
+          <li><a href="order.html" data-page="order">Order Online</a></li>
+          <li class="has-dropdown">
+            <a href="events.html" data-page="events">Events</a>
+            <button class="dd-toggle" type="button" aria-expanded="false" aria-label="Show Events submenu"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+            <ul class="dropdown">
+              <li><a href="events.html#private"><i class="fa-solid fa-door-closed" aria-hidden="true"></i> Private Dining</a></li>
+              <li><a href="events.html#packages"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> Packages</a></li>
+              <li><a href="events.html#spaces"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i> Our Spaces</a></li>
+              <li><a href="events.html#enquire"><i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i> Plan an Event</a></li>
+            </ul>
+          </li>
+          <li><a href="gift-cards.html" data-page="gift-cards">Gift Cards</a></li>
+          <li><a href="contact.html" data-page="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-extra">
+          <a href="reservation.html" class="btn"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Reserve a Table</a>
+          <a href="tel:+15125550142" class="btn btn-outline"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call (512) 555-0142</a>
+          <p>Tue–Sun · Closed Mondays</p>
+        </div>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="tel:+15125550142" class="nav-phone" aria-label="Call Marlow &amp; Fig"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+        <a href="reservation.html" class="btn btn-reserve-desktop" data-page-cta="reservation"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Reserve</a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-backdrop" aria-hidden="true"></div>
+
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-label="Welcome">
+    <div class="hero-media">
+      <img src="assets/images/hero/a-beautifully-plated-spread-of-1800.webp" alt="A spread of seasonal plates on a wooden table at Marlow &amp; Fig" fetchpriority="high" width="1800" height="1200">
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow">South Congress · Austin, Texas</span>
+        <h1>Seasonal plates, <em>slow evenings.</em></h1>
+        <p>A neighborhood bistro cooking honest American food over Texas oak, with a few well-traveled detours. Come for the wood-fired ribeye, stay for the patio and the fig-leaf ice cream.</p>
+        <div class="hero-actions">
+          <a href="reservation.html" class="btn btn-light"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Reserve a Table</a>
+          <a href="order.html" class="btn btn-ghost-light"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Order Pickup</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>40+</strong><span>Dishes, made in-house</span></div>
+          <div><strong>12</strong><span>Vegan dishes</span></div>
+          <div><strong>4.8★</strong><span>Guest rating*</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-card-wrap">
+      <div class="container">
+        <a href="menu.html?cat=mains" class="hero-card">
+          <img src="assets/images/food/herb-crusted-grilled-salmon-200.webp" alt="Herb-crusted salmon" width="72" height="72">
+          <div>
+            <small>Chef's pick tonight</small>
+            <h3>Herb-Crusted Salmon</h3>
+            <p>Lemon beurre blanc, crushed potatoes · <span data-usd="34">$34</span></p>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">Scroll<span></span></div>
+  </section>
+
+  <!-- ============ WELCOME ============ -->
+  <section class="section" id="welcome">
+    <div class="container split">
+      <div class="welcome-media" data-reveal="left">
+        <div class="img-frame">
+          <img src="assets/images/interior/warm-and-elegant-restaurant-ambience-900.webp" alt="Warm dining room with pendant lights at Marlow &amp; Fig" loading="lazy" width="900" height="1125">
+        </div>
+        <div class="img-frame small">
+          <img src="assets/images/food/pastry-chef-decorating-a-dessert-500.webp" alt="Chef finishing a plate at the pass" loading="lazy" width="500" height="500">
+        </div>
+        <div class="welcome-badge"><div><strong>Est.</strong><span>2016 on<br>South Congress</span></div></div>
+      </div>
+      <div data-reveal="right">
+        <span class="eyebrow">Welcome to Marlow &amp; Fig</span>
+        <h2 class="display" style="font-size:clamp(2.2rem,4.2vw,3.4rem)">A long table, a wood fire and <span class="script">good company.</span></h2>
+        <p class="lead">Chef Owen Marlow opened the restaurant in a converted 1940s bungalow, named after himself and the old fig tree that still shades the patio. The idea was simple: cook what Central Texas farmers bring to the back door, and treat every guest like a regular.</p>
+        <p>Everything from the sourdough to the ice cream is made here. Lunch is easy-going, dinner is candle-lit, and Sunday brunch comes with a jazz trio.</p>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Texas oak wood-fire grill</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Produce from farms within 100 miles</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Clear allergen labels on every dish</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Dog-friendly shaded patio</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="about.html" class="btn btn-outline">Our Story <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <div class="signature">
+            <img src="assets/images/food/executive-chef-120.webp" alt="Chef Owen Marlow" loading="lazy" width="58" height="58">
+            <div><strong>Owen Marlow</strong><span>Chef &amp; Owner</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIGNATURE DISHES ============ -->
+  <section class="section white" id="popular">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow center">Guest Favorites</span>
+        <h2>Plates People Come Back For</h2>
+        <p>Six dishes that have stayed on the menu since day one. Look for the dietary labels on every dish.</p>
+      </div>
+      <div class="dish-grid" data-stagger>
+        <article class="dish-card" data-reveal>
+          <div class="dish-media">
+            <img src="assets/images/food/peppercorn-tenderloin-steak-640.webp" alt="Sliced ribeye with peppercorn jus" loading="lazy" width="640" height="480">
+            <span class="dish-badge best"><i class="fa-solid fa-star" aria-hidden="true"></i> Guest Favorite</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top"><h3>Peppercorn Ribeye</h3></div>
+            <p>14 oz Texas ribeye off the oak grill, green peppercorn jus and whipped potatoes.</p>
+            <div class="dish-foot"><span class="price" data-usd="48">$48</span><span class="diet-badges"><span class="dbadge dbadge-gf" role="img" aria-label="Gluten-free" title="Gluten-free">GF</span></span></div>
+          </div>
+        </article>
+        <article class="dish-card" data-reveal>
+          <div class="dish-media">
+            <img src="assets/images/food/wood-fired-margherita-640.webp" alt="Wood-fired Margherita pizza with fresh basil" loading="lazy" width="640" height="480">
+            <span class="dish-badge best"><i class="fa-solid fa-star" aria-hidden="true"></i> Guest Favorite</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top"><h3>Wood-Fired Margherita</h3></div>
+            <p>San Marzano tomato, fresh mozzarella, basil and extra-virgin olive oil.</p>
+            <div class="dish-foot"><span class="price" data-usd="18">$18</span><span class="diet-badges"><span class="dbadge dbadge-v" role="img" aria-label="Vegetarian" title="Vegetarian">V</span></span></div>
+          </div>
+        </article>
+        <article class="dish-card" data-reveal>
+          <div class="dish-media">
+            <img src="assets/images/food/herb-crusted-grilled-salmon-640.webp" alt="Herb-crusted salmon with greens" loading="lazy" width="640" height="480">
+            <span class="dish-badge chef"><i class="fa-solid fa-award" aria-hidden="true"></i> Chef's Pick</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top"><h3>Herb-Crusted Salmon</h3></div>
+            <p>Faroe Islands salmon, lemon beurre blanc, crushed potatoes and greens.</p>
+            <div class="dish-foot"><span class="price" data-usd="34">$34</span><span class="diet-badges"><span class="dbadge dbadge-gf" role="img" aria-label="Gluten-free" title="Gluten-free">GF</span></span></div>
+          </div>
+        </article>
+        <article class="dish-card" data-reveal>
+          <div class="dish-media">
+            <img src="assets/images/food/urban-buddha-bowl-640.webp" alt="Grain bowl with sweet potato and avocado" loading="lazy" width="640" height="480">
+            <span class="dish-badge best"><i class="fa-solid fa-star" aria-hidden="true"></i> Guest Favorite</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top"><h3>Harvest Grain Bowl</h3></div>
+            <p>Quinoa, roasted sweet potato, avocado, chickpeas, almonds and tahini.</p>
+            <div class="dish-foot"><span class="price" data-usd="17">$17</span><span class="diet-badges"><span class="dbadge dbadge-vg" role="img" aria-label="Vegan" title="Vegan">VG</span><span class="dbadge dbadge-gf" role="img" aria-label="Gluten-free" title="Gluten-free">GF</span><span class="dbadge dbadge-df" role="img" aria-label="Dairy-free" title="Dairy-free">DF</span><span class="dbadge dbadge-n" role="img" aria-label="Contains nuts" title="Contains nuts">N</span></span></div>
+          </div>
+        </article>
+        <article class="dish-card" data-reveal>
+          <div class="dish-media">
+            <img src="assets/images/food/the-urban-gourmet-burger-640.webp" alt="Double cheeseburger with caramelized onion" loading="lazy" width="640" height="480">
+            <span class="dish-badge best"><i class="fa-solid fa-star" aria-hidden="true"></i> Guest Favorite</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top"><h3>The Marlow Burger</h3></div>
+            <p>Two smashed Texas Wagyu patties, aged cheddar, caramelized onion, chipotle aioli.</p>
+            <div class="dish-foot"><span class="price" data-usd="21">$21</span><span class="diet-badges"></span></div>
+          </div>
+        </article>
+        <article class="dish-card" data-reveal>
+          <div class="dish-media">
+            <img src="assets/images/food/belgian-chocolate-fudge-cake-640.webp" alt="Chocolate fudge cake with ice cream" loading="lazy" width="640" height="480">
+            <span class="dish-badge best"><i class="fa-solid fa-star" aria-hidden="true"></i> Guest Favorite</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-top"><h3>Chocolate Fudge Cake</h3></div>
+            <p>Warm dark chocolate cake with Madagascar vanilla bean ice cream.</p>
+            <div class="dish-foot"><span class="price" data-usd="12">$12</span><span class="diet-badges"><span class="dbadge dbadge-v" role="img" aria-label="Vegetarian" title="Vegetarian">V</span></span></div>
+          </div>
+        </article>
+      </div>
+      <div class="center-actions" data-reveal>
+        <a href="menu.html" class="btn">View the Full Menu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <a href="order.html" class="btn btn-outline"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Order for Pickup</a>
+      </div>
+      <p class="currency-note" data-currency-note hidden style="max-width:640px;margin:24px auto 0;text-align:center"></p>
+    </div>
+  </section>
+
+  <!-- ============ SPECIALTIES ============ -->
+  <section class="section" id="specialties">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow center">The Kitchen</span>
+        <h2>One Fire, Many Flavors</h2>
+        <p>Texas at heart, with an Italian oven and a soft spot for a good bowl of ramen.</p>
+      </div>
+      <div class="spec-grid" data-stagger>
+        <a href="menu.html?cat=mains" class="spec-card" data-reveal>
+          <img src="assets/images/food/peppercorn-tenderloin-steak-800.webp" alt="Grilled steak with vegetables" loading="lazy" width="800" height="1000">
+          <div class="spec-body">
+            <small>From the Oak Grill</small>
+            <h3>From the Kitchen</h3>
+            <p>Texas beef, Gulf fish and roast chicken cooked over live fire.</p>
+            <span class="text-link">See mains <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </div>
+        </a>
+        <a href="menu.html?cat=pizza-pasta" class="spec-card" data-reveal>
+          <img src="assets/images/food/penne-arrabbiata-800.webp" alt="Fresh pasta in tomato sauce" loading="lazy" width="800" height="1000">
+          <div class="spec-body">
+            <small>From the Wood Oven</small>
+            <h3>Pizza &amp; Pasta</h3>
+            <p>Naturally leavened dough and pasta rolled every morning.</p>
+            <span class="text-link">See pizza &amp; pasta <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </div>
+        </a>
+        <a href="menu.html?cat=global" class="spec-card" data-reveal>
+          <img src="assets/images/food/crystal-veg-dumplings-1000.webp" alt="Steamed dumplings in a bamboo basket" loading="lazy" width="1000" height="700">
+          <div class="spec-body">
+            <small>Further Afield</small>
+            <h3>Global Kitchen</h3>
+            <p>Ramen, poke and dumplings from our well-traveled sous chefs.</p>
+            <span class="text-link">See global dishes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </div>
+        </a>
+        <a href="menu.html?diet=vg" class="spec-card" data-reveal>
+          <img src="assets/images/food/garden-mezze-bowl-900.webp" alt="Colorful vegan mezze board" loading="lazy" width="900" height="900">
+          <div class="spec-body">
+            <small>Plant-Forward</small>
+            <h3>Vegan &amp; Vegetarian</h3>
+            <p>Not an afterthought: twelve fully plant-based dishes, clearly labeled.</p>
+            <span class="text-link">See vegan dishes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </div>
+        </a>
+        <a href="menu.html?cat=desserts" class="spec-card" data-reveal>
+          <img src="assets/images/food/classic-tiramisu-1000.webp" alt="Layered tiramisu dessert" loading="lazy" width="1000" height="700">
+          <div class="spec-body">
+            <small>The Sweet Finish</small>
+            <h3>Desserts &amp; Drinks</h3>
+            <p>House pastry, gelato, craft cocktails and zero-proof sips.</p>
+            <span class="text-link">See desserts <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY US ============ -->
+  <section class="section alt" id="why-us">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow center">Why Guests Love Us</span>
+        <h2>The Marlow &amp; Fig Way</h2>
+        <p>Five things we get right every service.</p>
+      </div>
+      <div class="feature-grid" data-stagger>
+        <div class="feature" data-reveal><div class="feature-icon"><i class="fa-solid fa-tractor" aria-hidden="true"></i></div><h3>Local Farms</h3><p>Most produce comes from farms within 100 miles of Austin.</p></div>
+        <div class="feature" data-reveal><div class="feature-icon"><i class="fa-solid fa-fire" aria-hidden="true"></i></div><h3>Live-Fire Cooking</h3><p>A Texas post-oak grill and a wood-fired pizza oven.</p></div>
+        <div class="feature" data-reveal><div class="feature-icon"><i class="fa-solid fa-wheat-awn-circle-exclamation" aria-hidden="true"></i></div><h3>Allergy-Aware</h3><p>Every dish labeled for vegan, gluten, dairy and nuts.</p></div>
+        <div class="feature" data-reveal><div class="feature-icon"><i class="fa-solid fa-dog" aria-hidden="true"></i></div><h3>Patio Life</h3><p>A shaded, dog-friendly patio with misters for August.</p></div>
+        <div class="feature" data-reveal><div class="feature-icon"><i class="fa-solid fa-universal-access" aria-hidden="true"></i></div><h3>Accessible</h3><p>Step-free entry, ADA restroom and large-print menus.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-head left" data-reveal style="max-width:none;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+        <div style="max-width:620px">
+          <span class="eyebrow">Events &amp; Private Dining</span>
+          <h2>Gather Here</h2>
+          <p class="mb-0">Rehearsal dinners, birthdays, team offsites and SXSW parties. Two private rooms and a patio you can book outright.</p>
+        </div>
+        <a href="events.html" class="btn btn-outline">Plan an Event <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="exp-mosaic">
+        <a href="events.html#spaces" class="exp-tile" data-reveal>
+          <img src="assets/images/interior/elegant-interior-with-warm-lighting-1000.webp" alt="Dining room with warm lighting and set tables" loading="lazy" width="1000" height="1200">
+          <div class="exp-body"><h3>The Dining Room</h3><p>Warm wood, low light and an open kitchen.</p></div>
+        </a>
+        <a href="events.html#private" class="exp-tile" data-reveal>
+          <img src="assets/images/food/guests-enjoying-a-private-event-1000.webp" alt="Guests raising glasses at a private dinner" loading="lazy" width="700" height="500">
+          <div class="exp-body"><h3>Private Dining</h3><p>The Fig Room seats up to 24.</p></div>
+        </a>
+        <a href="reservation.html?offer=chef" class="exp-tile" data-reveal>
+          <img src="assets/images/interior/candle-lit-table-for-two-700.webp" alt="Candle-lit table set for two" loading="lazy" width="700" height="500">
+          <div class="exp-body"><h3>Date Night</h3><p>The seven-course Chef's Tasting Menu.</p></div>
+        </a>
+        <a href="events.html#packages" class="exp-tile" data-reveal>
+          <img src="assets/images/food/party-celebrations-700.webp" alt="Balloons for a birthday celebration" loading="lazy" width="700" height="500">
+          <div class="exp-body"><h3>Celebrations</h3><p>Birthdays, showers and anniversaries.</p></div>
+        </a>
+        <a href="events.html#corporate" class="exp-tile" data-reveal>
+          <img src="assets/images/food/beautifully-arranged-buffet-for-a-700.webp" alt="Buffet set up for a corporate event" loading="lazy" width="700" height="500">
+          <div class="exp-body"><h3>Corporate</h3><p>Team lunches and full buyouts for 90.</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section alt" id="testimonials">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow center">Kind Words</span>
+        <h2>What Guests Are Saying</h2>
+        <p>Sample reviews written for this demo.</p>
+      </div>
+      <div class="testimonial-grid" data-stagger>
+        <figure class="testimonial" data-reveal>
+          <div class="stars" role="img" aria-label="Rated 5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <blockquote>“We booked the Fig Room for my sister's rehearsal dinner. The team handled every detail, and the ribeye had our out-of-town family talking for days.”</blockquote>
+          <figcaption class="reviewer"><span class="avatar" aria-hidden="true">MR</span><div><strong>Megan R.</strong><span>Private dinner · Travis Heights</span></div></figcaption>
+        </figure>
+        <figure class="testimonial" data-reveal>
+          <div class="stars" role="img" aria-label="Rated 5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <blockquote>“I have celiac disease and usually dread eating out. Here the gluten-free labels were clear, and the server checked with the kitchen without me asking.”</blockquote>
+          <figcaption class="reviewer"><span class="avatar a2" aria-hidden="true">DK</span><div><strong>Daniel K.</strong><span>Weeknight dinner · Zilker</span></div></figcaption>
+        </figure>
+        <figure class="testimonial" data-reveal>
+          <div class="stars" role="img" aria-label="Rated 4.5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+          <blockquote>“Visiting from London for a conference. Sunday jazz brunch on the patio was the highlight of the trip. Get the tiramisu.”</blockquote>
+          <figcaption class="reviewer"><span class="avatar a3" aria-hidden="true">SO</span><div><strong>Sophie O.</strong><span>Sunday brunch · visiting from London</span></div></figcaption>
+        </figure>
+      </div>
+      <div class="rating-summary" data-reveal>
+        <strong>4.8</strong>
+        <span class="stars mb-0" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span>
+        <span>Average from 1,900+ sample guest reviews (fictional demo data)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OFFERS ============ -->
+  <section class="section white" id="offers">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow center">Specials</span>
+        <h2>Something Extra This Season</h2>
+        <p>Sample specials for this demo. Pick one and we'll add it to your reservation request.</p>
+      </div>
+      <div class="offer-grid" data-stagger>
+        <article class="offer-card" data-reveal>
+          <div class="offer-media">
+            <img src="assets/images/food/table-spread-of-dishes-for-600.webp" alt="Shared snacks and drinks on the patio" loading="lazy" width="600" height="412">
+            <span class="offer-tag">Half-price snacks</span>
+          </div>
+          <div class="offer-body">
+            <h3>Patio Happy Hour</h3>
+            <p>Half-price small plates and <span data-usd="8">$8</span> house cocktails on the patio.</p>
+            <small>Tue–Fri · 3 PM – 6 PM</small>
+            <a href="reservation.html?offer=happyhour" class="text-link">Reserve with this special <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+        <article class="offer-card" data-reveal>
+          <div class="offer-media">
+            <img src="assets/images/food/berry-yoghurt-parfait-640.webp" alt="Brunch parfait with berries" loading="lazy" width="600" height="412">
+            <span class="offer-tag" data-usd="38">$38</span>
+          </div>
+          <div class="offer-body">
+            <h3>Sunday Jazz Brunch</h3>
+            <p>Three courses with a live jazz trio. Bottomless mimosas available for guests 21+.</p>
+            <small>Sundays · 10 AM – 3 PM · per person</small>
+            <a href="reservation.html?offer=brunch" class="text-link">Reserve with this special <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+        <article class="offer-card" data-reveal>
+          <div class="offer-media">
+            <img src="assets/images/interior/elegant-interior-with-warm-lighting-600.webp" alt="Candle-lit dining room for the tasting menu" loading="lazy" width="600" height="412">
+            <span class="offer-tag" data-usd="95">$95</span>
+          </div>
+          <div class="offer-body">
+            <h3>Chef's Tasting Menu</h3>
+            <p>Seven seasonal courses from Chef Owen. Optional wine pairing. Per person.</p>
+            <small>Thu–Sat · from 6 PM</small>
+            <a href="reservation.html?offer=chef" class="text-link">Reserve with this special <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+        <article class="offer-card" data-reveal>
+          <div class="offer-media">
+            <img src="assets/images/food/roast-chicken-proven-al-640.webp" alt="Roast chicken family platter" loading="lazy" width="600" height="412">
+            <span class="offer-tag" data-usd="120">$120</span>
+          </div>
+          <div class="offer-body">
+            <h3>Family Supper Sunday</h3>
+            <p>Roast chicken, two sides, salad, a pizza for the kids and dessert. Feeds four.</p>
+            <small>Sundays · from 5 PM</small>
+            <a href="reservation.html?offer=family" class="text-link">Reserve with this special <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+      </div>
+      <p class="fine-print">*All specials are fictional demo content. Prices in US dollars, before Texas sales tax (8.25%) and gratuity.</p>
+    </div>
+  </section>
+
+  <!-- ============ ORDER + GIFT ============ -->
+  <section class="section" id="more">
+    <div class="container">
+      <div class="mv-grid">
+        <div class="mv-card" data-reveal="left">
+          <div class="feature-icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></div>
+          <h3>Order for Pickup</h3>
+          <p>The full menu, packed to travel. Order ahead, choose a pickup time and skip the line. Curbside available.</p>
+          <a href="order.html" class="btn">Start an Order <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="mv-card dark" data-reveal="right">
+          <div class="feature-icon"><i class="fa-solid fa-gift" aria-hidden="true"></i></div>
+          <h3>Give a Gift Card</h3>
+          <p>Digital gift cards from <span data-usd="25">$25</span>, sent by email in minutes with your own message. Good for dinner, brunch and pickup.</p>
+          <a href="gift-cards.html" class="btn btn-light">Buy a Gift Card <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESERVATION CTA ============ -->
+  <section class="cta-band" aria-labelledby="cta-title">
+    <img class="cta-bg" src="assets/images/hero/1559339352-11d035aa65de-1800.webp" alt="" loading="lazy" width="1800" height="1000">
+    <div class="container" data-reveal>
+      <span class="eyebrow center">Reservations</span>
+      <h2 id="cta-title">Save Your Seat.</h2>
+      <p>Weekend tables go fast. Book online in under a minute, or call us and we'll sort it out.</p>
+      <div class="cta-actions">
+        <a href="reservation.html" class="btn"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Reserve a Table</a>
+        <a href="tel:+15125550142" class="btn btn-ghost-light"><i class="fa-solid fa-phone" aria-hidden="true"></i> (512) 555-0142</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATION & HOURS ============ -->
+  <section class="section" id="location">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow center">Visit Us</span>
+        <h2>Location &amp; Hours</h2>
+      </div>
+      <div class="location-grid">
+        <div class="map-placeholder" data-reveal="left" role="img" aria-label="Map placeholder showing Marlow &amp; Fig on South Congress Avenue, Austin">
+          <div class="map-pin">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <div class="map-label">
+              <strong>Marlow &amp; Fig</strong>
+              <span>South Congress Ave, Austin, TX 78704</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=South+Congress+Avenue+Austin+TX" target="_blank" rel="noopener" class="btn btn-sm"><i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i> Get Directions</a>
+            </div>
+          </div>
+          <span class="map-note">Map placeholder · demo location</span>
+        </div>
+        <div class="info-card" data-reveal="right">
+          <span class="open-status" data-open-status>Open Tue–Sun</span>
+          <h3>Come on by</h3>
+          <ul class="info-list">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><div><strong>Address</strong><span>South Congress Avenue, Austin, TX 78704</span></div></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><div><strong>Phone</strong><a href="tel:+15125550142">(512) 555-0142</a></div></li>
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><div><strong>Email</strong><a href="mailto:hello@example.com">hello@example.com</a></div></li>
+            <li><i class="fa-regular fa-clock" aria-hidden="true"></i><div style="flex:1"><strong>Hours</strong>
+              <table class="hours-table"><tbody>
+                <tr><td>Tuesday – Thursday</td><td>11:30 AM – 10:00 PM</td></tr>
+                <tr><td>Friday – Saturday</td><td>11:30 AM – 11:00 PM</td></tr>
+                <tr><td>Sunday (brunch until 3 PM)</td><td>10:00 AM – 9:00 PM</td></tr>
+                <tr><td>Monday</td><td>Closed</td></tr>
+              </tbody></table></div></li>
+          </ul>
+          <div class="info-actions">
+            <a href="reservation.html" class="btn">Reserve a Table</a>
+            <a href="contact.html" class="btn btn-outline">Contact Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="note-strip" data-reveal>
+        <i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i>
+        <p><strong>About gratuity:</strong> prices don't include Texas sales tax (8.25%) or gratuity. Tipping is at your discretion; 18–20% is customary in the US. Parties of 8 or more have an automatic 20% service charge, which goes entirely to our team.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="Marlow &amp; Fig, home">
+          <span class="logo-mark" aria-hidden="true">M<em>&amp;</em>F</span>
+          <span class="logo-text">Marlow &amp; Fig<small>Modern Bistro · Austin, TX</small></span>
+        </a>
+        <p class="footer-about">A neighborhood bistro on South Congress serving seasonal American cooking with a few well-traveled detours. Wood-fired, made from scratch and best enjoyed on the patio.</p>
+        <div class="socials" aria-label="Social media">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (opens in new tab)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (opens in new tab)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok (opens in new tab)"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          <a href="https://www.yelp.com/" target="_blank" rel="noopener" aria-label="Yelp (opens in new tab)"><i class="fa-brands fa-yelp" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html">Order Online</a></li>
+          <li><a href="reservation.html">Reservations</a></li>
+          <li><a href="events.html">Events &amp; Private Dining</a></li>
+          <li><a href="gift-cards.html">Gift Cards</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>South Congress Avenue<br>Austin, TX 78704</span></li>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+15125550142">(512) 555-0142</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><i class="fa-solid fa-square-parking" aria-hidden="true"></i><span>Free lot behind the building · valet Fri–Sat</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul class="footer-hours">
+          <li><span>Tue – Thu</span><span>11:30 AM – 10 PM</span></li>
+          <li><span>Fri – Sat</span><span>11:30 AM – 11 PM</span></li>
+          <li><span>Sunday</span><span>10 AM – 9 PM</span></li>
+          <li class="closed"><span>Monday</span><span>Closed</span></li>
+          <li><span>Sunday brunch</span><span>10 AM – 3 PM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; <span data-year>2026</span> Marlow &amp; Fig. All rights reserved. · <a href="accessibility.html">Accessibility</a></span>
+        <span class="demo-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Portfolio demo. All business details, offers, reviews, ratings and prices are fictional.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile quick actions -->
+  <nav class="mobile-bar" aria-label="Quick actions">
+    <a href="tel:+15125550142" class="mb-ghost"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call</a>
+    <a href="order.html" class="mb-ghost"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Order</a>
+    <a href="reservation.html" class="mb-primary"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Reserve</a>
+  </nav>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+
+<script src="js/main.js" defer></script>
+<script src="js/currency.js" defer></script>
+</body>
+</html>

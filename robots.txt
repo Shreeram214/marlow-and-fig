@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marlow-and-fig-demo.pages.dev/sitemap.xml
