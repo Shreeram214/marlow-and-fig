@@ -62,7 +62,7 @@
 .order-section { padding-top: 26px; scroll-margin-top: calc(var(--header-h) + 70px); }
 .order-section h2 { font-size: 1.9rem; margin-bottom: 14px; }
 .order-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.order-item { display: grid; grid-template-columns: 1fr 104px; gap: 14px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+.order-item { display: grid; grid-template-columns: minmax(0, 1fr) 104px; gap: 14px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
 .order-item h3 { font-size: 1.12rem; margin: 0 0 4px; }
 .order-item p { font-size: .84rem; color: var(--muted); margin: 0 0 8px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .order-item .price { font-size: 1.2rem; }
@@ -122,7 +122,7 @@
 .success-check { width: 74px; height: 74px; border-radius: 50%; background: #e4f1e7; color: #2f6b3c; display: grid; place-items: center; font-size: 1.9rem; margin: 0 auto 14px; }
 
 /* ---------- Gift cards ---------- */
-.gc-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.gc-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: start; }
 .gc-preview-wrap { position: sticky; top: calc(var(--header-h) + 24px); }
 .gift-card {
   aspect-ratio: 1.586; border-radius: 22px; padding: 28px 30px; color: #fff; position: relative; overflow: hidden;
@@ -193,7 +193,7 @@
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
-  .order-layout { grid-template-columns: 1fr; }
+  .order-layout { grid-template-columns: minmax(0, 1fr); }
   .cart-card { position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 90; border-radius: 22px 22px 0 0; max-height: 86vh; overflow-y: auto; transform: translateY(105%); transition: transform .35s var(--ease); visibility: hidden; }
   .cart-card.open { transform: none; visibility: visible; }
   .cart-close { display: inline-grid !important; }
@@ -203,12 +203,12 @@
   }
   .mobile-cart-btn[hidden] { display: none !important; }
   body:has(.mobile-cart-btn:not([hidden])) .toast { bottom: 92px; }
-  .gc-layout { grid-template-columns: 1fr; }
+  .gc-layout { grid-template-columns: minmax(0, 1fr); }
   .gc-preview-wrap { position: static; }
   .pkg-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 768px) {
-  .order-list { grid-template-columns: 1fr; }
+  .order-list { grid-template-columns: minmax(0, 1fr); }
   .pkg-grid { grid-template-columns: 1fr; }
   .a11y-grid { grid-template-columns: 1fr; }
   .gc-perks { grid-template-columns: 1fr; }
@@ -237,3 +237,18 @@
 .qr-hero .currency-switch button { color: rgba(255,255,255,.85); height: 30px; }
 .qr-hero .currency-switch button.active { background: #fff; color: var(--ink); }
 .qr-item-meta .diet-badges { justify-content: flex-start; }
+
+/* Hidden occasion radios: keep them from stretching past their chip */
+.occasion-chips input { width: 1px; height: 1px; margin: 0; }
+
+/* Event spaces table becomes stacked cards on phones */
+@media (max-width: 600px) {
+  .space-table, .space-table tbody, .space-table tr, .space-table td { display: block; width: 100%; }
+  .space-table { background: none; border: 0; }
+  .space-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .space-table tr { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 18px; margin-bottom: 12px; }
+  .space-table td { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px dashed var(--line); text-align: right; }
+  .space-table td::before { content: attr(data-label); font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: left; flex-shrink: 0; }
+  .space-table td:first-child { font-size: 1.05rem; }
+  .space-table tr td:last-child { border-bottom: 0; }
+}
